@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffb8d2">
+  <title>Microwide Kids — Explore with Nelao</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Rounded kid-friendly font. If you are offline the game falls back to a system font. -->
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-view="home">
+<div id="app">
+  <header class="topbar">
+    <button id="btnBack" class="round-btn" aria-label="Go back" style="visibility:hidden">◀</button>
+    <div class="brand">microwide<b>kids</b></div>
+    <div class="top-right">
+      <span class="pill" title="Stars">⭐ <b id="starCount">0</b></span>
+      <button id="btnMusic" class="round-btn sm" aria-label="Music on or off">🎵</button>
+      <button id="btnParent" class="round-btn sm" aria-label="Grown-ups: hold to open settings">⚙️<i class="hold-ring"></i></button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <div id="stageHost" class="stage-host"></div>
+
+    <div id="panel" class="panel">
+      <section id="p-home" class="active">
+        <button class="big-btn play-btn" id="btnPlay" aria-label="Play"><span class="tri"></span></button>
+        <div class="hint-text">Tap to play with Nelao!</div>
+      </section>
+
+      <section id="p-language">
+        <p class="p-title">Which language shall we learn?</p>
+        <div class="cards2" id="langCards"></div>
+      </section>
+
+      <section id="p-menu">
+        <p class="p-title" id="menuTitle">What shall we do?</p>
+        <div class="cards2">
+          <button class="big-btn" id="mAdventure" style="--c:var(--red);--d:var(--red-d)"><span class="ico">🧭</span><span class="lbl">Adventure</span></button>
+          <button class="big-btn" id="mFind" style="--c:var(--blue);--d:var(--blue-d)"><span class="ico">👂</span><span class="lbl">Find it!</span></button>
+          <button class="big-btn" id="mStories" style="--c:var(--purple);--d:var(--purple-d)"><span class="ico">📖</span><span class="lbl">Stories</span></button>
+          <button class="big-btn" id="mStickers" style="--c:var(--pink);--d:var(--pink-d)"><span class="ico">🌟</span><span class="lbl">Stickers</span></button>
+          <button class="big-btn wide" id="mChat" style="--c:var(--teal);--d:var(--teal-d)"><span class="ico">💬</span><span class="lbl">Chat with Nelao</span></button>
+        </div>
+      </section>
+
+      <section id="p-adventure">
+        <div class="tools" id="advTools">
+          <button class="round-btn" id="btnAskAgain" aria-label="Ask me again">🔁</button>
+          <button class="round-btn" id="btnHearChoices" aria-label="Hear the choices">👂</button>
+        </div>
+        <div id="advBody" style="display:contents"></div>
+      </section>
+
+      <section id="p-find">
+        <div class="tools"><button class="round-btn" id="btnReplayWord" aria-label="Hear the word again">🔊</button></div>
+        <div class="answers" id="findCards"></div>
+      </section>
+
+      <section id="p-stories">
+        <p class="p-title">Pick a story!</p>
+        <div class="cards2" id="storyCards"></div>
+      </section>
+
+      <section id="p-reader">
+        <div class="native-card" id="nativeCard">
+          <span class="lg" id="ncLang"></span>
+          <div class="nt" id="ncText">…</div>
+          <div class="ne" id="ncEn"></div>
+          <div class="ne" id="ncExtra"></div>
+          <button class="round-btn sm spk-btn" id="btnSayAgain" aria-label="Hear it again">🔊</button>
+        </div>
+        <div class="dots" id="dots"></div>
+        <div class="reader-controls">
+          <button class="round-btn" id="btnPrev" aria-label="Previous page">◀</button>
+          <button class="round-btn main" id="btnPlayPause" aria-label="Pause or play">⏸</button>
+          <button class="round-btn" id="btnNext" aria-label="Next page">▶</button>
+        </div>
+      </section>
+
+      <section id="p-chat">
+        <div class="chat-head"><span class="chat-title">💬 Chat with Nelao</span><span class="ai-badge" id="aiBadge">…</span></div>
+        <div class="chat-log" id="chatLog" aria-live="polite"></div>
+        <div class="chips" id="chatChips"></div>
+        <form class="chat-form" id="chatForm" autocomplete="off">
+          <button type="button" class="round-btn" id="btnMic" aria-label="Talk to Nelao" hidden>🎤</button>
+          <input id="chatInput" type="text" maxlength="200" placeholder="Type or tap a picture…" aria-label="Message for Nelao" enterkeyhint="send">
+          <button type="submit" class="round-btn send" id="btnSend" aria-label="Send">➤</button>
+        </form>
+      </section>
+
+      <section id="p-stickers">
+        <div class="sticker-head"><h2 id="stickerTitle">My Stickers</h2><div class="top-right"><button class="round-btn sm" id="tabOsh" aria-label="Oshiwambo stickers">🌻</button><button class="round-btn sm" id="tabOtj" aria-label="Otjiherero stickers">🦒</button></div></div>
+        <div class="sticker-grid" id="stickerGrid"></div>
+      </section>
+
+      <section id="p-finale">
+        <div class="finale-stars" id="finaleStars">⭐⭐⭐</div>
+        <div class="finale-row">
+          <button class="big-btn" id="fAgain" style="--c:var(--green);--d:var(--green-d)" aria-label="Play again"><span class="ico">🔁</span></button>
+          <button class="big-btn" id="fStories" style="--c:var(--purple);--d:var(--purple-d)" aria-label="Stories"><span class="ico">📖</span></button>
+          <button class="big-btn" id="fMenu" style="--c:var(--orange);--d:var(--orange-d)" aria-label="Home menu"><span class="ico">🏠</span></button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div id="luluLayer"></div>
+  <canvas id="confetti"></canvas>
+
+  <dialog id="parentDialog"><div class="dlg" id="parentBody"></div></dialog>
+</div>
+
+<script src="data/content.js"></script>
+<script src="audio/manifest.js"></script>
+<script src="js/sfx.js"></script>
+<script src="js/voice.js"></script>
+<script src="js/characters.js"></script>
+<script src="js/rig.js"></script>
+<script src="js/world.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

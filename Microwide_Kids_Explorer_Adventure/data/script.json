@@ -1,0 +1,145 @@
+{
+  "_note": "Every English line Nelao says. {lang} = language name, {en} = English word. Edit freely, then run: python tools/build_data.py",
+  "hello": [
+    "Hello, friend! I am Nelao! Let's go on an adventure together!"
+  ],
+  "tap_play": [
+    "Tap the big green button to start!"
+  ],
+  "choose_language": [
+    "Which language shall we learn today?"
+  ],
+  "language_chosen": [
+    "{lang}! Wonderful! Let's go!"
+  ],
+  "menu": [
+    "What shall we do today?"
+  ],
+  "adventure_start": [
+    "Come on, let's explore! Follow me!"
+  ],
+  "walking": [
+    "Here we go!",
+    "Walk, walk, walk!",
+    "I wonder what we will find!",
+    "Off we go, explorer!",
+    "This way! Come with me!"
+  ],
+  "found": [
+    "Look! I found something!",
+    "Oh wow! What is that?",
+    "Ooh, look at this!",
+    "Wait! What do I see?"
+  ],
+  "ask_thing": [
+    "Can you help me? What is this called in {lang}?"
+  ],
+  "ask_other": [
+    "Can you help me? How do you say {en} in {lang}?"
+  ],
+  "hint": [
+    "Which one do you think it is? Tap one!",
+    "Lulu can help us! Can you tap the right one?"
+  ],
+  "hint_point": [
+    "Look! Lulu is pointing to it!"
+  ],
+  "wrong": [
+    "Oops! Try another one!",
+    "Almost! Try again!",
+    "Hmm, not that one. You can do it!"
+  ],
+  "correct": [
+    "Yes! Great job!",
+    "Hooray! You did it!",
+    "Wow, you are so clever!",
+    "Super! That's right!"
+  ],
+  "means": [
+    "That means {en}!"
+  ],
+  "say_with_me": [
+    "Say it with me!"
+  ],
+  "nice_saying": [
+    "Beautiful!",
+    "Well said!",
+    "You sound amazing!"
+  ],
+  "finale": [
+    "We did it! You are a superstar explorer! Let's dance!"
+  ],
+  "play_again": [
+    "Do you want to play again?"
+  ],
+  "find_intro": [
+    "Listen carefully! I will say a word. Can you find it?"
+  ],
+  "find_ask": [
+    "Can you find it?",
+    "Where is it? Tap the picture!"
+  ],
+  "find_correct": [
+    "Yes! You found it!",
+    "Hooray! That's it!",
+    "Brilliant! You found it!"
+  ],
+  "story_menu": [
+    "Which story shall we read?"
+  ],
+  "story_end": [
+    "The end! Did you like the story?"
+  ],
+  "story_again": [
+    "Shall we read it again?"
+  ],
+  "chat_hello": [
+    "Hi! I am Nelao! You can talk to me. Tap a picture or type!"
+  ],
+  "chat_offline": {
+    "hello": [
+      "Hello, friend! I am so happy to see you!",
+      "Hi hi! Let's have fun together!"
+    ],
+    "name": [
+      "My name is Nelao! I am an explorer. What shall we explore?"
+    ],
+    "how_are_you": [
+      "I am super happy! I love exploring. How are you?"
+    ],
+    "thanks": [
+      "You are so welcome!",
+      "Yay! Happy to help you!"
+    ],
+    "bye": [
+      "Bye bye, explorer! See you soon!"
+    ],
+    "love": [
+      "Aww! I love you too, my friend!"
+    ],
+    "dance": [
+      "Yay! Let's dance! Wiggle, wiggle, wiggle!"
+    ],
+    "story": [
+      "Ooh, I love stories! Let's go read one!"
+    ],
+    "adventure": [
+      "Let's go exploring! Follow me!"
+    ],
+    "find": [
+      "Let's play Find it! Listen carefully!"
+    ],
+    "teach": [
+      "Let's learn a new word! Do you know how to say {en} in {lang}?",
+      "Here is a word for you! Look at the {en}!"
+    ],
+    "word": [
+      "Ooh, {en}! Listen, here is how we say it in {lang}!",
+      "Great choice! Let me teach you {en} in {lang}!"
+    ],
+    "fallback": [
+      "Hmm, I love that! Do you want to learn a new word with me?",
+      "Ooh, tell me more! Or shall we learn a word?"
+    ]
+  }
+}

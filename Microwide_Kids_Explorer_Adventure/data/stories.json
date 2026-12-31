@@ -1,0 +1,89 @@
+{
+  "_note": "Stories are built ONLY from phrases/words in the language CSV files, so the native-language lines stay as verified as the dataset. 'say' is Nelao's English narration. 'phrase' / 'word' are English keys looked up in the CSV. Run: python tools/build_data.py",
+  "osh": [
+    {
+      "id": "osh-morning", "title": "Good Morning, Sun!", "emoji": "🌅", "color": "#ffb347",
+      "pages": [
+        {"theme": "dawn", "deco": ["🐓", "🌅"], "mood": "sleep", "say": "The sun peeks over the hills. It is a brand new day! Mama calls me.", "phrase": "Wake up"},
+        {"theme": "dawn", "deco": ["🏡", "☀️"], "mood": "wave", "say": "I stretch and jump out of bed. Mama smiles at me.", "phrase": "Good morning"},
+        {"theme": "village", "deco": ["🪣", "🧼"], "mood": "idle", "say": "Before we eat, Mama reminds me about my hands.", "phrase": "Wash your hands", "word": "water"},
+        {"theme": "village", "deco": ["🥘", "🍞"], "mood": "cheer", "say": "Mmm! The pot is full of yummy food.", "phrase": "Time to eat", "word": "food"},
+        {"theme": "village", "deco": ["👩🏾", "💛"], "mood": "wave", "say": "I say a big thank you to Mama.", "phrase": "Thank you very much"},
+        {"theme": "day", "deco": ["🏫", "🎒"], "mood": "wave", "say": "Off to school! Mama waves goodbye.", "phrase": "Have a nice day", "word": "school"}
+      ]
+    },
+    {
+      "id": "osh-play", "title": "Playtime with Friends", "emoji": "⚽", "color": "#5bc0eb",
+      "pages": [
+        {"theme": "day", "deco": ["🌳", "🧑🏾‍🤝‍🧑🏾"], "mood": "wave", "say": "I see my friend under the big tree. My friend waves at me.", "phrase": "How are you?", "word": "friend"},
+        {"theme": "day", "deco": ["🌳", "☀️"], "mood": "cheer", "say": "I wave back and tell my friend how I feel.", "phrase": "I am fine"},
+        {"theme": "day", "deco": ["⚽", "🥅"], "mood": "cheer", "say": "Look, a ball! My friend has a great idea.", "phrase": "Let's go play", "word": "ball"},
+        {"theme": "baobab", "deco": ["🪨", "🦎"], "mood": "think", "say": "Uh oh! There is a big stone on the path.", "phrase": "Be careful", "word": "stone"},
+        {"theme": "day", "deco": ["⚽", "🎉"], "mood": "cheer", "say": "We kick the ball and it flies into the goal! Hooray!", "phrase": "Great job!"},
+        {"theme": "dusk", "deco": ["😄", "🌇"], "mood": "cheer", "say": "What a fun day! My heart is full of joy.", "phrase": "I am happy"},
+        {"theme": "dusk", "deco": ["👋🏾", "🌇"], "mood": "wave", "say": "The sun is going down. It is time to say goodbye to my friend.", "phrase": "See you tomorrow"}
+      ]
+    },
+    {
+      "id": "osh-bedtime", "title": "Bedtime at Home", "emoji": "🌙", "color": "#8e7dff",
+      "pages": [
+        {"theme": "dusk", "deco": ["🏡", "🌇"], "mood": "wave", "say": "The sun is sleepy and I run all the way home. Everybody is happy to see me.", "phrase": "Welcome home", "word": "house"},
+        {"theme": "village", "deco": ["🥘", "😋"], "mood": "think", "say": "My tummy is rumbling. It is making funny noises!", "phrase": "I am hungry"},
+        {"theme": "village", "deco": ["🍲", "🍞"], "mood": "cheer", "say": "Mama puts dinner on the table. It smells so good!", "phrase": "Time to eat", "word": "food"},
+        {"theme": "village", "deco": ["💧", "🥛"], "mood": "idle", "say": "Glug, glug, glug. A big drink of cool water.", "phrase": "Drink some water", "word": "water"},
+        {"theme": "night", "deco": ["🥱", "🌙"], "mood": "sleep", "say": "Yaaawn. My eyes feel heavy and my legs feel wobbly.", "phrase": "I am tired"},
+        {"theme": "night", "deco": ["🛏️", "🌙"], "mood": "sleep", "say": "Mama tucks me in, nice and cosy.", "phrase": "Go to sleep"},
+        {"theme": "night", "deco": ["⭐", "🌙"], "mood": "sleep", "say": "The stars twinkle in the sky and the moon smiles down at me.", "phrase": "Goodnight", "word": "star"}
+      ]
+    },
+    {
+      "id": "osh-school", "title": "Story Time at School", "emoji": "📚", "color": "#7bd88f",
+      "pages": [
+        {"theme": "school", "deco": ["🏫", "🎒"], "mood": "wave", "say": "I walk to my school. The sun is shining and I am so excited.", "word": "school"},
+        {"theme": "school", "deco": ["🧑🏾‍🏫", "📚"], "mood": "idle", "say": "My teacher is waiting for us. She asks everyone to get ready.", "phrase": "Stand up", "word": "teacher"},
+        {"theme": "school", "deco": ["🤫", "📖"], "mood": "idle", "say": "Shhh! The teacher is going to tell us a story.", "phrase": "Be quiet"},
+        {"theme": "school", "deco": ["📘", "✨"], "mood": "think", "say": "Now it is my turn. I open my book.", "phrase": "Read a book", "word": "book"},
+        {"theme": "school", "deco": ["🧠", "💡"], "mood": "cheer", "say": "I read every word, all by myself!", "phrase": "You are smart"},
+        {"theme": "school", "deco": ["🎉", "👏🏾"], "mood": "cheer", "say": "Everybody claps for me. I feel like a star!", "phrase": "Great job!"}
+      ]
+    }
+  ],
+  "otj": [
+    {
+      "id": "otj-friend", "title": "Meeting a New Friend", "emoji": "🤝🏾", "color": "#ff7b9c",
+      "pages": [
+        {"theme": "school", "deco": ["🏫", "🧒🏾"], "mood": "wave", "say": "Near the school, I see a new face. A new friend!", "phrase": "Hello", "word": "friend"},
+        {"theme": "school", "deco": ["🧒🏾", "💬"], "mood": "think", "say": "I want to know my new friend's name.", "phrase": "What is your name?"},
+        {"theme": "day", "deco": ["🌳", "🧒🏾"], "mood": "wave", "say": "I tell my new friend my name, too.", "phrase": "My name is..."},
+        {"theme": "day", "deco": ["🗺️", "🧭"], "mood": "think", "say": "I am curious. Where does my friend live?", "phrase": "Where are you from?"},
+        {"theme": "baobab", "deco": ["🏡", "🌳"], "mood": "idle", "say": "My friend points to a faraway place on the map.", "phrase": "I am from..."},
+        {"theme": "day", "deco": ["🤝🏾", "💛"], "mood": "cheer", "say": "We shake hands and smile. We are going to be good friends!", "phrase": "Pleased to meet you"},
+        {"theme": "dusk", "deco": ["👋🏾", "🌇"], "mood": "wave", "say": "The day is over. We wave goodbye until tomorrow.", "phrase": "Goodbye"}
+      ]
+    },
+    {
+      "id": "otj-day", "title": "A Day with the Sun", "emoji": "☀️", "color": "#ffc93c",
+      "pages": [
+        {"theme": "dawn", "deco": ["🐓", "🌅"], "mood": "wave", "say": "The sun comes up and the birds start to sing. I jump out of bed.", "phrase": "Good morning"},
+        {"theme": "dawn", "deco": ["🏡", "👋🏾"], "mood": "wave", "say": "A neighbour walks by. I wave at her.", "phrase": "How are you?", "word": "home"},
+        {"theme": "dawn", "deco": ["🏡", "😊"], "mood": "cheer", "say": "She is happy to hear from me and asks me back.", "phrase": "I am fine. How about you?"},
+        {"theme": "school", "deco": ["🏫", "🧑🏾‍🏫"], "mood": "wave", "say": "The sun is high in the sky. It is time to greet my teacher at school.", "phrase": "Good afternoon", "word": "teacher"},
+        {"theme": "dusk", "deco": ["🌇", "🌳"], "mood": "idle", "say": "The sky turns pink and orange. The big tree makes long shadows.", "phrase": "Good evening", "word": "tree"},
+        {"theme": "night", "deco": ["🌙", "⭐"], "mood": "sleep", "say": "The moon and stars come out. Time for sleep, sleepy head.", "phrase": "Good night"}
+      ]
+    },
+    {
+      "id": "otj-village", "title": "Welcome to Our Home", "emoji": "🏡", "color": "#3ec9b0",
+      "pages": [
+        {"theme": "village", "deco": ["🏡", "🧑🏾‍🤝‍🧑🏾"], "mood": "wave", "say": "A visitor is coming to our home! I run to the door.", "phrase": "Welcome", "word": "home"},
+        {"theme": "village", "deco": ["🏡", "🚪"], "mood": "wave", "say": "Come in, come in! Please step inside.", "word": "come"},
+        {"theme": "village", "deco": ["🪑", "🏡"], "mood": "idle", "say": "I bring the best chair for our guest.", "word": "chair"},
+        {"theme": "village", "deco": ["💧", "🥤"], "mood": "idle", "say": "I bring cool, fresh water for our guest.", "word": "water"},
+        {"theme": "village", "deco": ["🥘", "🔥"], "mood": "cheer", "say": "Mama is cooking in the big pot. It smells yummy!", "word": "pot"},
+        {"theme": "baobab", "deco": ["🌳", "🏡"], "mood": "idle", "say": "I show our guest the big tree behind our home.", "word": "tree"},
+        {"theme": "village", "deco": ["💛", "🤗"], "mood": "cheer", "say": "Our guest is so happy and thanks us.", "phrase": "Thank you"},
+        {"theme": "dusk", "deco": ["👋🏾", "🌇"], "mood": "wave", "say": "It is getting late. We wave goodbye to our guest.", "phrase": "Goodbye"}
+      ]
+    }
+  ]
+}
